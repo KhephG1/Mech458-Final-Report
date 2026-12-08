@@ -1,0 +1,207 @@
+\documentclass[11pt]{article} % Pieter: Set normal-text font size to 11
+\usepackage{graphicx} % Required for inserting images
+
+\usepackage[margin=1in]{geometry} % Default LaTeX margins are just crazy
+\usepackage{datetime2} % Get current date and time in various formats
+% \usepackage{fontspec} % I'm not a huge Times New Roman fan
+\usepackage{fancyhdr} % Gives better separation betweeen headers/footers and page contents
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath} % Fast Times-like serif font for pdfLaTeX
+\usepackage{parskip} % Adjust indents and line spacing
+\usepackage{makecell} % Line breaks and more flexible formatting in table cells
+\usepackage{float} % Gives us options if TeX does weird things with our floating objects (figures/tables)
+\usepackage[colorlinks=true,linkcolor=blue]{hyperref} % Particularly nice for table of contents
+\usepackage{listings} % Code block formatting and numbering ("program listings")
+\usepackage{amsmath} %equations
+\usepackage{pdfpages}   % embed whole PDFs
+\usepackage{siunitx} % 
+\usepackage[style=ieee,
+            backend=biber,
+            sorting=none,  
+            maxnames=3,
+            minnames=1]{biblatex}
+\addbibresource{bibtex.bib}   
+%%%%%%%%%%%%%%%%%%%%%%%
+% Header/Footer Setup %
+%%%%%%%%%%%%%%%%%%%%%%%
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\setlength{\headheight}{36.0pt}
+\fancyhead[L]{}
+\fancyhead[C]{}
+\fancyhead[R]{}
+\fancyfoot[L]{}
+\fancyfoot[C]{\thepage}
+\fancyfoot[R]{}
+
+\renewcommand{\contentsname}{Table of Contents} % Rename Table of Contents
+\renewcommand{\indent}{\hspace*{0.5cm}} % Not fully sure why I had this here
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Program Listing Formatting %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\lstset{                % code listings
+    language=C,
+    basicstyle=\ttfamily\footnotesize,
+    breaklines=true,
+    postbreak=\mbox{$\hookrightarrow$\space},
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    tabsize=4,
+    showstringspaces=false
+}
+
+\begin{document}
+
+% Title page (layout retained from the original report; replace bracketed fields)
+\thispagestyle{empty}
+{\begingroup
+\vspace*{0.1\textheight}
+\centering
+{\Large UNIVERSITY OF VICTORIA}\\[\baselineskip]
+{\Large Department of Mechanical Engineering}\\[\baselineskip]
+{\Large MECH458 Group 2}\\[4\baselineskip]
+{\huge Laboratory Project:\\
+\mbox{Object Inspection and Sorting System}}\\[\baselineskip]
+\vspace*{0.2\textheight}
+\begin{tabular}{cc}
+    {\Large Khephren Gould} & {\Large Clifton Tollefson} \\
+    {\Large V01012827} & {\Large V01004341}
+\end{tabular}
+\vfill
+{\Large \today}
+\endgroup}
+\newpage
+
+% Front matter
+\pagenumbering{roman}
+\tableofcontents
+\newpage
+
+% Main matter
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section{Introduction}
+
+\section{Problem Description and Specifications}
+
+\section{System Technical Documentation}
+
+\subsection{System High Level Diagram}
+
+\subsection{Circuit Diagram}
+
+\subsection{System Algorithm Description}
+ include pseudocode or flowchart
+
+\section{System Performance Specifications}
+Maximum operating parameters (system setup which achieves the minimum speed to complete the sorting task, however may lead to unsatisfactory SPI
+
+\subsection{Recommended Operating Parameters}
+
+\section{Testing and Calibration Procedures}
+ie what is done to prove your system is accurate
+
+\section{Limitations and System Drawbacks}
+
+\begin{itemize}
+    \item e.g. is the system performance limited by inherent properties,
+external factor
+    \item e.g. was any major performance criteria sacrificed in order to
+accommodate some other system requirement. Why was this
+necessary?
+\end{itemize}
+
+\section{Experience and Recommendations}
+\begin{itemize}
+    \item What can be improved upon to improve the system design that you were unable to alter (e.g. the conveyor system
+    \item What improvements can be made to improve the entire laboratory experience (other than the obvious such as tim
+\end{itemize}
+\subsubsection{Overview}
+
+\subsubsection{General-Purpose Input and Output}
+
+\subsubsection{Serial Peripheral Interface}
+
+\subsubsection{SSD1306 Display}
+
+\subsubsection{Analog-to-Digial Converter}
+
+\subsubsection{Digital-to-Analog Converter}
+
+\subsubsection{Timers}
+
+\subsubsection{Main Program}
+
+\section{Testing and Results}
+
+\subsection{Procedure}
+
+\subsection{Results}
+
+\section{Discussion}
+
+\subsection{Measurement Ranges, Resolutions and System Limitations}
+
+\subsection{Additional Features}
+
+\subsubsection{User Button Debouncing}
+
+\subsubsection{Frequency Smoothing}
+
+\subsection{Differences from industry}
+
+\section{Conclusions and Next Steps}
+
+\printbibliography[heading=bibnumbered]
+
+\appendix
+
+\section{Circuit Schematic}
+
+\section{Code Listings}
+
+\subsection{main.c}
+
+\subsection{lcd.h}
+
+\subsection{lcd.c}
+
+\subsection{breadboardio.h}
+
+\subsection{breadboardio.c}
+
+\subsection{adc.h}
+
+\subsection{adc.c}
+
+\subsection{dcmotor.h}
+
+\subsection{dcmotor.c}
+
+\subsection{timer.h}
+
+\subsection{timer.c}
+
+\subsection{stepper.h}
+
+\subsection{stepper.c}
+
+\subsection{event_queue.h}
+
+\subsection{event_queue.c}
+
+\subsection{linked_queue.h}
+
+\subsection{linked_queue.c}
+
+
+
+
+\subsection{my_utils.h}
+
+\end{document}
